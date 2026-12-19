@@ -2,37 +2,37 @@
 Quản lý yêu cầu cho dự án Hệ thống Quản lý Đào tạo (TMS) — ICTU
 # TMS - Hệ thống Quản lý Đào tạo (ICTU)
 
-## 1. Thông tin dự án
+## Thông tin dự án
 - **Môn học:** Phân tích và Quản lý Yêu cầu (AMS331)
 - **Thời gian:** 12 tháng
 - **Team:** 12 người (3 BA, 5 Dev, 2 QA, 1 PO, 1 RE Lead)
-- **Mô hình:** Hybrid (Upfront Planning + Agile/Scrum)
+- **Mô hình:** Hybrid (upfront planning + Agile/Scrum)
 
-## 2. Cấu trúc quản lý yêu cầu
+## Cấu trúc quản lý yêu cầu
 
 ### Phân cấp yêu cầu
-- **NEED:** Nhu cầu của stakeholder.
-- **FEAT:** Tính năng của hệ thống.
-- **UC:** Ca sử dụng.
-- **SUPL:** Yêu cầu phi chức năng.
+- **NEED:** Milestone (vd: `Phase 1 - MVP`, gắn nhãn `NEED-01`, `NEED-02`, `NEED-03`)
+- **FEAT:** Issue dùng template *Feature Request* + label `feature` (đóng vai trò Epic chứa task list liên kết các UC con)
+- **UC:** Issue dùng template *User Story* + label `use-case`
+- **SUPL:** Issue + label `non-functional` và nhãn `FURPS+` (`FURPS-F`, `FURPS-U`, `FURPS-R`, `FURPS-P`, `FURPS-S`)
 
-### Trạng thái yêu cầu
+### Trạng thái yêu cầu (GitHub Projects Kanban Board)
+| Cột Projects | Ý nghĩa |
+| :--- | :--- |
+| **Backlog** | Yêu cầu đã ghi nhận nhưng chưa được ưu tiên cho sprint/phase hiện tại |
+| **In Analysis** | BA đang phân tích, làm rõ, viết acceptance criteria |
+| **Specified** | Đã có acceptance criteria, sẵn sàng cho developer |
+| **In Development** | Developer đang code (có branch/PR liên kết) |
+| **In Review** | QA đang test; PR đang được review |
+| **Done** | Đã hoàn thành, đã merge, đã verify |
 
-| Trạng thái | Ý nghĩa |
-|---|---|
-| Backlog | Chưa được ưu tiên cho sprint hiện tại |
-| In Analysis | BA đang phân tích |
-| Specified | Đã có Acceptance Criteria |
-| In Development | Developer đang lập trình |
-| In Review | QA đang kiểm thử |
-| Done | Đã hoàn thành và merge |
+### Traceability & Quy ước làm việc
+- Mỗi issue **UC** phải ghi rõ `FEAT ID` liên quan và được liệt kê trong Task List của issue **FEAT** cha.
+- Mỗi issue **SUPL** gắn nhãn `non-functional` + `FURPS-*` và liên kết tới `FEAT` / `UC` tương ứng.
+- Mỗi **Pull Request (PR)** phải mention ít nhất 1 issue (vd: `Closes #6` hoặc `Refs #6`).
+- Thay đổi phạm vi sau khi chốt baseline phải mở issue theo template *Change Request* (label `change-request`).
 
-## 3. Traceability
-- Mỗi UC liên kết đến FEAT và NEED tương ứng.
-- Mỗi FEAT liên kết đến NEED mà nó phục vụ.
-- Mỗi Pull Request phải tham chiếu ít nhất một Issue.
-
-## 4. Công cụ sử dụng
-- GitHub Issues: Quản lý yêu cầu.
-- GitHub Projects: Theo dõi tiến độ.
-- GitHub Labels: Phân loại và ưu tiên yêu cầu.
+### Liên kết nhanh
+- [Kanban Board](https://github.com/OWNER/tms-requirements/projects/1)
+- [Issue Templates](https://github.com/OWNER/tms-requirements/issues/new/choose)
+- [Traceability Matrix (Wiki)](https://github.com/OWNER/tms-requirements/wiki/Traceability)
