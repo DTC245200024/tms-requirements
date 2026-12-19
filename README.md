@@ -36,3 +36,10 @@ Quản lý yêu cầu cho dự án Hệ thống Quản lý Đào tạo (TMS) —
 - [Kanban Board](https://github.com/OWNER/tms-requirements/projects/1)
 - [Issue Templates](https://github.com/OWNER/tms-requirements/issues/new/choose)
 - [Traceability Matrix (Wiki)](https://github.com/OWNER/tms-requirements/wiki/Traceability)
+
+## Traceability Matrix
+| NEED | FEAT | UC / CR liên quan | SUPL liên quan | Milestone |
+| :--- | :--- | :--- | :--- | :--- |
+| #7 NEED-01 | #4 FEAT-01 | #1 UC-DK-01, #2 UC-DK-02, #10 CR-01 | #9 SUPL-P-01 | Core Registration (P0) |
+| #7 NEED-01 | #5 FEAT-02 | — | #9 SUPL-P-01 | Timetable & Academic Portal |
+| #8 NEED-02 | #6 FEAT-03 | #3 UC-TC-01 | — | Timetable & Academic Portal |
